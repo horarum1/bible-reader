@@ -1,0 +1,538 @@
+{
+ "books": [
+  {
+   "id": "GEN",
+   "name": "Genesis",
+   "lang": "he",
+   "chapters": 50,
+   "file": "books/GEN.json"
+  },
+  {
+   "id": "EXO",
+   "name": "Exodus",
+   "lang": "he",
+   "chapters": 40,
+   "file": "books/EXO.json"
+  },
+  {
+   "id": "LEV",
+   "name": "Leviticus",
+   "lang": "he",
+   "chapters": 27,
+   "file": "books/LEV.json"
+  },
+  {
+   "id": "NUM",
+   "name": "Numbers",
+   "lang": "he",
+   "chapters": 36,
+   "file": "books/NUM.json"
+  },
+  {
+   "id": "DEU",
+   "name": "Deuteronomy",
+   "lang": "he",
+   "chapters": 34,
+   "file": "books/DEU.json"
+  },
+  {
+   "id": "JOS",
+   "name": "Joshua",
+   "lang": "he",
+   "chapters": 24,
+   "file": "books/JOS.json"
+  },
+  {
+   "id": "JDG",
+   "name": "Judges",
+   "lang": "he",
+   "chapters": 21,
+   "file": "books/JDG.json"
+  },
+  {
+   "id": "RUT",
+   "name": "Ruth",
+   "lang": "he",
+   "chapters": 4,
+   "file": "books/RUT.json"
+  },
+  {
+   "id": "1SA",
+   "name": "1 Samuel",
+   "lang": "he",
+   "chapters": 31,
+   "file": "books/1SA.json"
+  },
+  {
+   "id": "2SA",
+   "name": "2 Samuel",
+   "lang": "he",
+   "chapters": 24,
+   "file": "books/2SA.json"
+  },
+  {
+   "id": "1KI",
+   "name": "1 Kings",
+   "lang": "he",
+   "chapters": 22,
+   "file": "books/1KI.json"
+  },
+  {
+   "id": "2KI",
+   "name": "2 Kings",
+   "lang": "he",
+   "chapters": 25,
+   "file": "books/2KI.json"
+  },
+  {
+   "id": "1CH",
+   "name": "1 Chronicles",
+   "lang": "he",
+   "chapters": 29,
+   "file": "books/1CH.json"
+  },
+  {
+   "id": "2CH",
+   "name": "2 Chronicles",
+   "lang": "he",
+   "chapters": 36,
+   "file": "books/2CH.json"
+  },
+  {
+   "id": "EZR",
+   "name": "Ezra",
+   "lang": "he",
+   "chapters": 10,
+   "file": "books/EZR.json"
+  },
+  {
+   "id": "NEH",
+   "name": "Nehemiah",
+   "lang": "he",
+   "chapters": 13,
+   "file": "books/NEH.json"
+  },
+  {
+   "id": "EST",
+   "name": "Esther",
+   "lang": "he",
+   "chapters": 10,
+   "file": "books/EST.json"
+  },
+  {
+   "id": "JOB",
+   "name": "Job",
+   "lang": "he",
+   "chapters": 42,
+   "file": "books/JOB.json"
+  },
+  {
+   "id": "PSA",
+   "name": "Psalms",
+   "lang": "he",
+   "chapters": 150,
+   "file": "books/PSA.json"
+  },
+  {
+   "id": "PRO",
+   "name": "Proverbs",
+   "lang": "he",
+   "chapters": 31,
+   "file": "books/PRO.json"
+  },
+  {
+   "id": "ECC",
+   "name": "Ecclesiastes",
+   "lang": "he",
+   "chapters": 12,
+   "file": "books/ECC.json"
+  },
+  {
+   "id": "SNG",
+   "name": "Song of Solomon",
+   "lang": "he",
+   "chapters": 8,
+   "file": "books/SNG.json"
+  },
+  {
+   "id": "ISA",
+   "name": "Isaiah",
+   "lang": "he",
+   "chapters": 66,
+   "file": "books/ISA.json"
+  },
+  {
+   "id": "JER",
+   "name": "Jeremiah",
+   "lang": "he",
+   "chapters": 52,
+   "file": "books/JER.json"
+  },
+  {
+   "id": "LAM",
+   "name": "Lamentations",
+   "lang": "he",
+   "chapters": 5,
+   "file": "books/LAM.json"
+  },
+  {
+   "id": "EZK",
+   "name": "Ezekiel",
+   "lang": "he",
+   "chapters": 48,
+   "file": "books/EZK.json"
+  },
+  {
+   "id": "DAN",
+   "name": "Daniel",
+   "lang": "he",
+   "chapters": 12,
+   "file": "books/DAN.json"
+  },
+  {
+   "id": "HOS",
+   "name": "Hosea",
+   "lang": "he",
+   "chapters": 14,
+   "file": "books/HOS.json"
+  },
+  {
+   "id": "JOL",
+   "name": "Joel",
+   "lang": "he",
+   "chapters": 4,
+   "file": "books/JOL.json"
+  },
+  {
+   "id": "AMO",
+   "name": "Amos",
+   "lang": "he",
+   "chapters": 9,
+   "file": "books/AMO.json"
+  },
+  {
+   "id": "OBA",
+   "name": "Obadiah",
+   "lang": "he",
+   "chapters": 1,
+   "file": "books/OBA.json"
+  },
+  {
+   "id": "JON",
+   "name": "Jonah",
+   "lang": "he",
+   "chapters": 4,
+   "file": "books/JON.json"
+  },
+  {
+   "id": "MIC",
+   "name": "Micah",
+   "lang": "he",
+   "chapters": 7,
+   "file": "books/MIC.json"
+  },
+  {
+   "id": "NAM",
+   "name": "Nahum",
+   "lang": "he",
+   "chapters": 3,
+   "file": "books/NAM.json"
+  },
+  {
+   "id": "HAB",
+   "name": "Habakkuk",
+   "lang": "he",
+   "chapters": 3,
+   "file": "books/HAB.json"
+  },
+  {
+   "id": "ZEP",
+   "name": "Zephaniah",
+   "lang": "he",
+   "chapters": 3,
+   "file": "books/ZEP.json"
+  },
+  {
+   "id": "HAG",
+   "name": "Haggai",
+   "lang": "he",
+   "chapters": 2,
+   "file": "books/HAG.json"
+  },
+  {
+   "id": "ZEC",
+   "name": "Zechariah",
+   "lang": "he",
+   "chapters": 14,
+   "file": "books/ZEC.json"
+  },
+  {
+   "id": "MAL",
+   "name": "Malachi",
+   "lang": "he",
+   "chapters": 3,
+   "file": "books/MAL.json"
+  },
+  {
+   "id": "MAT",
+   "name": "Matthew",
+   "lang": "gr",
+   "chapters": 28,
+   "file": "books/MAT.json"
+  },
+  {
+   "id": "MRK",
+   "name": "Mark",
+   "lang": "gr",
+   "chapters": 16,
+   "file": "books/MRK.json"
+  },
+  {
+   "id": "LUK",
+   "name": "Luke",
+   "lang": "gr",
+   "chapters": 24,
+   "file": "books/LUK.json"
+  },
+  {
+   "id": "JHN",
+   "name": "John",
+   "lang": "gr",
+   "chapters": 21,
+   "file": "books/JHN.json"
+  },
+  {
+   "id": "ACT",
+   "name": "Acts",
+   "lang": "gr",
+   "chapters": 28,
+   "file": "books/ACT.json"
+  },
+  {
+   "id": "ROM",
+   "name": "Romans",
+   "lang": "gr",
+   "chapters": 16,
+   "file": "books/ROM.json"
+  },
+  {
+   "id": "1CO",
+   "name": "1 Corinthians",
+   "lang": "gr",
+   "chapters": 16,
+   "file": "books/1CO.json"
+  },
+  {
+   "id": "2CO",
+   "name": "2 Corinthians",
+   "lang": "gr",
+   "chapters": 13,
+   "file": "books/2CO.json"
+  },
+  {
+   "id": "GAL",
+   "name": "Galatians",
+   "lang": "gr",
+   "chapters": 6,
+   "file": "books/GAL.json"
+  },
+  {
+   "id": "EPH",
+   "name": "Ephesians",
+   "lang": "gr",
+   "chapters": 6,
+   "file": "books/EPH.json"
+  },
+  {
+   "id": "PHP",
+   "name": "Philippians",
+   "lang": "gr",
+   "chapters": 4,
+   "file": "books/PHP.json"
+  },
+  {
+   "id": "COL",
+   "name": "Colossians",
+   "lang": "gr",
+   "chapters": 4,
+   "file": "books/COL.json"
+  },
+  {
+   "id": "1TH",
+   "name": "1 Thessalonians",
+   "lang": "gr",
+   "chapters": 5,
+   "file": "books/1TH.json"
+  },
+  {
+   "id": "2TH",
+   "name": "2 Thessalonians",
+   "lang": "gr",
+   "chapters": 3,
+   "file": "books/2TH.json"
+  },
+  {
+   "id": "1TI",
+   "name": "1 Timothy",
+   "lang": "gr",
+   "chapters": 6,
+   "file": "books/1TI.json"
+  },
+  {
+   "id": "2TI",
+   "name": "2 Timothy",
+   "lang": "gr",
+   "chapters": 4,
+   "file": "books/2TI.json"
+  },
+  {
+   "id": "TIT",
+   "name": "Titus",
+   "lang": "gr",
+   "chapters": 3,
+   "file": "books/TIT.json"
+  },
+  {
+   "id": "PHM",
+   "name": "Philemon",
+   "lang": "gr",
+   "chapters": 1,
+   "file": "books/PHM.json"
+  },
+  {
+   "id": "HEB",
+   "name": "Hebrews",
+   "lang": "gr",
+   "chapters": 13,
+   "file": "books/HEB.json"
+  },
+  {
+   "id": "JAS",
+   "name": "James",
+   "lang": "gr",
+   "chapters": 5,
+   "file": "books/JAS.json"
+  },
+  {
+   "id": "1PE",
+   "name": "1 Peter",
+   "lang": "gr",
+   "chapters": 5,
+   "file": "books/1PE.json"
+  },
+  {
+   "id": "2PE",
+   "name": "2 Peter",
+   "lang": "gr",
+   "chapters": 3,
+   "file": "books/2PE.json"
+  },
+  {
+   "id": "1JN",
+   "name": "1 John",
+   "lang": "gr",
+   "chapters": 5,
+   "file": "books/1JN.json"
+  },
+  {
+   "id": "2JN",
+   "name": "2 John",
+   "lang": "gr",
+   "chapters": 1,
+   "file": "books/2JN.json"
+  },
+  {
+   "id": "3JN",
+   "name": "3 John",
+   "lang": "gr",
+   "chapters": 1,
+   "file": "books/3JN.json"
+  },
+  {
+   "id": "JUD",
+   "name": "Jude",
+   "lang": "gr",
+   "chapters": 1,
+   "file": "books/JUD.json"
+  },
+  {
+   "id": "REV",
+   "name": "Revelation",
+   "lang": "gr",
+   "chapters": 22,
+   "file": "books/REV.json"
+  }
+ ],
+ "files": [
+  "books/GEN.json",
+  "books/EXO.json",
+  "books/LEV.json",
+  "books/NUM.json",
+  "books/DEU.json",
+  "books/JOS.json",
+  "books/JDG.json",
+  "books/RUT.json",
+  "books/1SA.json",
+  "books/2SA.json",
+  "books/1KI.json",
+  "books/2KI.json",
+  "books/1CH.json",
+  "books/2CH.json",
+  "books/EZR.json",
+  "books/NEH.json",
+  "books/EST.json",
+  "books/JOB.json",
+  "books/PSA.json",
+  "books/PRO.json",
+  "books/ECC.json",
+  "books/SNG.json",
+  "books/ISA.json",
+  "books/JER.json",
+  "books/LAM.json",
+  "books/EZK.json",
+  "books/DAN.json",
+  "books/HOS.json",
+  "books/JOL.json",
+  "books/AMO.json",
+  "books/OBA.json",
+  "books/JON.json",
+  "books/MIC.json",
+  "books/NAM.json",
+  "books/HAB.json",
+  "books/ZEP.json",
+  "books/HAG.json",
+  "books/ZEC.json",
+  "books/MAL.json",
+  "books/MAT.json",
+  "books/MRK.json",
+  "books/LUK.json",
+  "books/JHN.json",
+  "books/ACT.json",
+  "books/ROM.json",
+  "books/1CO.json",
+  "books/2CO.json",
+  "books/GAL.json",
+  "books/EPH.json",
+  "books/PHP.json",
+  "books/COL.json",
+  "books/1TH.json",
+  "books/2TH.json",
+  "books/1TI.json",
+  "books/2TI.json",
+  "books/TIT.json",
+  "books/PHM.json",
+  "books/HEB.json",
+  "books/JAS.json",
+  "books/1PE.json",
+  "books/2PE.json",
+  "books/1JN.json",
+  "books/2JN.json",
+  "books/3JN.json",
+  "books/JUD.json",
+  "books/REV.json",
+  "lex/bdb.json",
+  "lex/thayer.json",
+  "lex/abbott.json",
+  "lemmas.json"
+ ]
+}

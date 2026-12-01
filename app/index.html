@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f3ea">
+<title>Reading Companion</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="bar">
+  <button id="prev" class="icon" aria-label="Previous chapter">‹</button>
+  <select id="book" aria-label="Book"></select>
+  <select id="chapter" aria-label="Chapter"></select>
+  <button id="next" class="icon" aria-label="Next chapter">›</button>
+  <span class="grow"></span>
+  <span class="fontbtns">
+    <button id="fontDown" class="icon small" aria-label="Smaller text">A−</button>
+    <button id="fontUp" class="icon small" aria-label="Larger text">A+</button>
+  </span>
+  <span class="split">
+    <button id="readerToggle" class="chip" aria-pressed="false" title="Reader's mode: highlight rarer words">Reader</button><button class="chip caret" data-menu="readerMenu" aria-label="Reader's mode options" aria-expanded="false">▾</button>
+  </span>
+  <span class="split">
+    <button id="ilToggle" class="chip" aria-pressed="false" title="Show interlinear rows under every word">Interlinear</button><button class="chip caret" data-menu="ilMenu" aria-label="Interlinear options" aria-expanded="false">▾</button>
+  </span>
+  <button id="settingsBtn" class="icon" aria-label="Settings">⚙</button>
+</header>
+
+<!-- Reader's mode menu -->
+<div id="readerMenu" class="menu" hidden>
+  <p class="muted">Highlights words rarer than the threshold. Words you mark “I know this word” are never highlighted.</p>
+  <div class="row">Hebrew: fewer than
+    <select id="thHeb"></select> <input type="number" id="thHebCustom" min="1" max="99999" class="num" hidden> times</div>
+  <div class="row">Greek: fewer than
+    <select id="thGrk"></select> <input type="number" id="thGrkCustom" min="1" max="9999" class="num" hidden> times</div>
+  <p class="muted">Aramaic words are counted separately and use the Hebrew threshold.</p>
+  <div class="row">Gloss for highlighted words
+    <label><input type="radio" name="glossMode" value="under"> Under the word</label>
+    <label><input type="radio" name="glossMode" value="tap"> When tapped</label>
+  </div>
+  <label class="row"><input type="checkbox" id="skipProper"> Don't highlight proper names or gentilics</label>
+  <div class="row"><button id="knownList" class="btn">Words I know…</button></div>
+  <p class="muted"><span class="w seen">Blue</span> = a word you have looked up that is rarer than these thresholds
+    (or one you chose “Remember this lookup” for). Hold a word to remember or forget a lookup.</p>
+</div>
+
+<!-- Interlinear menu -->
+<div id="ilMenu" class="menu" hidden>
+  <p class="muted"><b>Tap</b> a word to show these rows under it and under every other occurrence of the same lemma; tap again to hide them.
+    <b>Press and hold</b> a word for details, the lexicon and “I know this word”.
+    The <b>Interlinear</b> button shows the rows under every word.</p>
+  <div class="row checks" id="ilRows"></div>
+  <div class="row"><button id="closeAll" class="btn">Hide all opened words</button></div>
+  <p class="muted">Gloss: MACULA contextual gloss · BSB: Berean Standard Bible word alignment · KJV: approximate, by Strong's number.</p>
+</div>
+
+<div id="layout">
+  <main id="text" tabindex="-1"></main>
+  <aside id="side" hidden>
+    <div class="sheet-head"><span id="sideTitle"></span><button class="icon close" data-close="side" aria-label="Close">×</button></div>
+    <div id="sideBody" class="sheet-body"></div>
+  </aside>
+</div>
+
+<!-- word details popup -->
+<div id="pop" class="pop" hidden role="dialog" aria-label="Word details"></div>
+
+<!-- settings -->
+<div id="settings" class="modal" hidden role="dialog" aria-label="Settings">
+  <div class="modal-card">
+    <div class="sheet-head"><b>Settings</b><button class="icon close" data-close="settings" aria-label="Close">×</button></div>
+    <div class="sheet-body settings-body">
+      <section>
+        <h3>Text</h3>
+        <label class="row">Text size <input type="range" id="fontSize" min="16" max="48" step="1"><output id="fontSizeOut"></output></label>
+        <div class="row">Layout
+          <label><input type="radio" name="layout" value="verse"> Verse per line</label>
+          <label><input type="radio" name="layout" value="para"> Paragraphs</label>
+        </div>
+        <div class="row">Hebrew paragraphs
+          <label><input type="radio" name="hebPar" value="mt"> Masoretic (petuchah/setumah)</label>
+          <label><input type="radio" name="hebPar" value="bsb"> BSB English paragraphs</label>
+        </div>
+        <label class="row"><input type="checkbox" id="hideAccents"> Hide Hebrew cantillation (keep vowels)</label>
+        <label class="row">Theme
+          <select id="theme"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select>
+        </label>
+        <p class="muted">Reader's mode and interlinear options are in the ▾ menus next to those buttons.</p>
+      </section>
+      <section>
+        <h3>Parallel English (tap a verse number)</h3>
+        <div class="row">
+          <label><input type="checkbox" id="parBSB"> BSB</label>
+          <label><input type="checkbox" id="parKJV"> KJV</label>
+        </div>
+      </section>
+      <section>
+        <h3>Lookup history</h3>
+        <div class="row">
+          <button id="exportBtn" class="btn">Export history &amp; known words</button>
+          <label class="btn">Import… <input type="file" id="importFile" accept="application/json,.json" hidden></label>
+          <button id="clearHistory" class="btn danger">Clear history</button>
+        </div>
+        <p id="historyStats" class="muted"></p>
+      </section>
+      <section>
+        <h3>Offline</h3>
+        <p id="offlineStatus" class="muted"></p>
+        <p class="muted"><a href="about.html">Sources, licences and attributions</a></p>
+      </section>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

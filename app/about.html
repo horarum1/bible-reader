@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources and Licences</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  body { overflow: auto; display: block; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 16px 60px; line-height: 1.55; }
+  h1 { font-size: 24px; } h2 { font-size: 18px; margin-top: 28px; }
+  td, th { vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<p><a href="./">← Back to the reader</a></p>
+<h1>Sources, licences and attributions</h1>
+<p>This reader contains no original text of its own. It combines the openly licensed datasets below.
+Where a licence is CC BY 4.0, this page is the required attribution.</p>
+
+<h2>Original-language texts and annotations</h2>
+<table>
+<tr><th>Data</th><th>Used for</th><th>Licence</th></tr>
+<tr><td><a href="https://github.com/Clear-Bible/macula-hebrew">MACULA Hebrew Linguistic Datasets</a> © 2022–2024 Biblica, Inc. Includes the Westminster Leningrad Codex, Westminster Hebrew Syntax (© J. Alan Groves Center) and OpenScriptures Hebrew Bible morphology.</td>
+  <td>Hebrew/Aramaic text, lemmas, morphology, extended Strong's numbers, glosses, word frequencies</td><td>CC BY 4.0 (WLC: unrestricted)</td></tr>
+<tr><td><a href="https://github.com/Clear-Bible/macula-greek">MACULA Greek Linguistic Datasets</a> © 2022–2024 Biblica, Inc.</td>
+  <td>Greek lemmas, morphology, Strong's numbers, glosses, word frequencies</td><td>CC BY 4.0</td></tr>
+<tr><td><a href="https://github.com/LogosBible/SBLGNT">SBL Greek New Testament</a> © 2010 Society of Biblical Literature and Logos Bible Software</td>
+  <td>Greek text and paragraph divisions</td><td>CC BY 4.0</td></tr>
+<tr><td><a href="https://github.com/openscriptures/morphhb">OpenScriptures Hebrew Bible</a> (Open Scriptures Hebrew Bible Project)</td>
+  <td>Petuchah / setumah paragraph markers</td><td>CC BY 4.0 (WLC text: public domain)</td></tr>
+</table>
+
+<h2>English</h2>
+<table>
+<tr><th>Data</th><th>Used for</th><th>Licence</th></tr>
+<tr><td><a href="https://bereanbible.com">Berean Standard Bible</a> and Berean interlinear tables (bsb_tables)</td>
+  <td>Parallel English (BSB) and word-level BSB alignment; also the original→English verse mapping</td><td>Public domain (dedicated 2023)</td></tr>
+<tr><td><a href="https://ebible.org/find/details.php?id=eng-kjv2006">King James Version with Strong's numbers</a> (eBible.org, eng-kjv2006)</td>
+  <td>Parallel English (KJV) and approximate word-level KJV (matched by Strong's number within the verse)</td><td>Public domain</td></tr>
+</table>
+
+<h2>Lexicons</h2>
+<table>
+<tr><th>Data</th><th>Licence</th></tr>
+<tr><td>Brown–Driver–Briggs, from the <a href="https://github.com/openscriptures/HebrewLexicon">Open Scriptures Hebrew Lexicon</a> (Open Scriptures Hebrew Bible Project); linked to Strong's via its LexicalIndex</td><td>Markup CC BY 4.0; BDB text public domain</td></tr>
+<tr><td>Thayer's Greek-English Lexicon (1889), <a href="https://github.com/imbennyhim/Every-Promise-Thayers">Every-Promise-Thayers</a> edition</td><td>CC0 / public domain</td></tr>
+<tr><td>Abbott-Smith, <i>A Manual Greek Lexicon of the New Testament</i> (1922), <a href="https://github.com/translatable-exegetical-tools/Abbott-Smith">TEI edition</a></td><td>Public domain</td></tr>
+<tr><td>LSJ is not bundled; Greek words link to <a href="https://logeion.uchicago.edu/">Logeion</a> when online.</td><td>—</td></tr>
+</table>
+
+<h2>Fonts</h2>
+<table>
+<tr><td>Gentium Plus © SIL International</td><td>SIL Open Font License 1.1 (<a href="fonts/GentiumPlus-OFL.txt">licence</a>)</td></tr>
+<tr><td>Ezra SIL © SIL International (Hebrew fallback)</td><td>SIL Open Font License 1.1 (<a href="fonts/EzraSIL-Licenses.txt">licence</a>)</td></tr>
+<tr><td>SBL Hebrew © Society of Biblical Literature — used when installed on the device or supplied by the site owner; not redistributed here</td><td>SBL font licence</td></tr>
+</table>
+
+<h2>Notes on method</h2>
+<ul>
+<li>Frequencies are counted over the whole of MACULA Hebrew (WLC) and MACULA Greek (SBLGNT). Hebrew and Aramaic lemmas are counted separately.</li>
+<li>Greek lemmas are keyed by the Strong's number of their dictionary headword (e.g. ἦν and ἐστιν both count under εἰμί, G1510).</li>
+<li>Hebrew words are shown whole; the popup lists each morpheme (prefixes, suffixes) with its own lemma.</li>
+<li>KJV word glosses are approximate: they list the KJV words tagged with the same Strong's number in the corresponding English verse.</li>
+</ul>
+</main>
+</body>
+</html>
